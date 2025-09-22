@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+#nav-menu {
+  display: flex;              
+  justify-content: center;    
+  align-items: center;        
+  gap: 4rem;                 
+  padding: 1rem;              
+  font-family: 'Poppins', sans-serif; 
+}
+
+#nav-menu h1 {
+  margin: 0;
+  font-size: 1.2rem;          
+  font-weight: 500;          
+  cursor: pointer;            
+  transition: all 0.3s ease;  
+  padding: 12px 24px;         
+  border-radius: 25px;      
+}
+
+#nav-menu h1:hover {
+  color: #e91e63;            
+  transform: translateY(-2px); 
+  box-shadow: 0 4px 15px rgba(233, 30, 99, 0.2); 
+}
+
+.active .link h1 {
+  color: #e91e63;            
+  background: rgba(233, 30, 99, 0.1); 
+  border-radius: 25px;        
+}
+
+.link {
+  text-decoration: none;
+  color: #333;               
+  transition: all 0.3s ease;  
+  position: relative;   
+}
+
+.link h1 {
+  color: inherit;             
+}
+
+
+.link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 8px;
+  left: 50%;
+  background: linear-gradient(90deg, #e91e63, #f8bbd9);
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.link:hover::after {
+  width: 80%;
+}
+
+.active .link::after {
+  width: 80%;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  #nav-menu {
+    flex-direction: row;
+    gap: 1rem;
+    padding: 1.5rem 1rem;
+  }
+  
+  #nav-menu h1 {
+    font-size: 1.1rem;
+    padding: 10px 20px;
+  }
+}

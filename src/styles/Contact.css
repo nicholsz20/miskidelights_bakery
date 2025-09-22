@@ -1,0 +1,93 @@
+.contact-container {
+    height: 100%;
+    width: 100;
+    margin: 0 auto;
+    padding: 2rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.contact-info-container, .insta-container {
+    height: 400px;
+    width: 50%;
+}
+
+.contact-info {
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 0 auto;
+    justify-content: flex-start; 
+    max-width: 250px; 
+    padding-bottom: 5px;
+}
+
+.social-username {
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+.social-icon {
+    width: 40px; 
+    display: flex;
+    justify-content: center;
+    font-size: 2.8rem; 
+}
+
+
+.contact-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin: 0 auto;
+    max-width: 600px;
+}
+
+.contact-header h2 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: black;
+    margin: 0 0 1rem 0;
+    line-height: 1.2;
+}
+
+.contact-header p {
+    font-size: 1.4rem;
+    color: black;
+    line-height: 1.6;
+    margin: 0;
+    max-width: 500px;
+    font-weight: bold;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .contact-container{
+      padding: 15px;
+      width: 75%;
+      flex-direction: column;      
+    }
+    .contact-info-container {
+        height: 100%;
+        width: 100%;
+    }
+    .insta-container {
+        flex: none;
+        width: 100%;
+        margin: 0 auto;
+    }
+    .social-icon {
+        width: 40px; 
+        display: flex;
+        justify-content: center;
+        font-size: 2.4rem; 
+    }
+    .social-username {
+        font-weight: bold;
+        font-size: 1.2rem;
+    }
+}
